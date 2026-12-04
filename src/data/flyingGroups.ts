@@ -24,7 +24,7 @@ export type FlyingGroup = {
   gbif: GbifFilter;
   color: string;
   softColor: string;
-  icon: "bug" | "butterfly" | "bird" | "bat" | "squirrel" | "fish" | "frog" | "lizard" | "squid" | "spider" | "pterosaur";
+  icon: "bug" | "butterfly" | "bird" | "bat" | "squirrel" | "fish" | "frog" | "lizard" | "squid" | "spider" | "pterosaur" | "bee" | "dragonfly";
 };
 
 export const FLYING_GROUPS: FlyingGroup[] = [
@@ -165,12 +165,12 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     wings:
       "Two pairs of long, veined membranous wings held outstretched at rest. The wings cannot fold back over the body.",
     wingAnatomyNotes: "Independent wing muscles, dense venation, non-folding wings",
-    taxonomy: "Arthropoda › Insecta › Odonata",
+    taxonomy: "Arthropoda › Insecta › Palaeoptera",
     examples: ["Emperor dragonfly", "Blue damselfly", "Four-spotted chaser", "Banded demoiselle"],
     gbif: { taxonKey: 789 },
-    color: "#0e7490",
-    softColor: "#cffafe",
-    icon: "bug",
+    color: "#b45309",
+    softColor: "#fef3c7",
+    icon: "dragonfly",
   },
   {
     id: "chiroptera",
@@ -286,7 +286,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     taxonomy: "Chordata › Mammalia › Diprotodontia › Petauridae › Petaurus",
     examples: ["Sugar glider", "Squirrel glider", "Mahogany glider"],
     gbif: { taxonKey: 8302764 },
-    color: "#0f766e",
+    color: "#115e59",
     softColor: "#ccfbf1",
     icon: "squirrel",
   },
@@ -339,54 +339,54 @@ export const FLYING_GROUPS: FlyingGroup[] = [
   },
   {
     id: "hymenoptera",
-    name: "Hymenoptera",
-    shortName: "Hymenoptera",
-    tagline: "",
-    category: "",
-    flightType: "",
-    status: "",
+    name: "Bees & Wasps",
+    shortName: "Bees & Wasps",
+    tagline: "Two pairs of wings hooked into one.",
+    category: "Insects",
+    flightType: "Flight",
+    status: "Living",
     description:
-      "",
+      "Hymenoptera is one of the largest insect orders, including bees, wasps, sawflies, and ants. Most flying species have two pairs of membranous wings, while many ants are wingless except for reproductive castes. Bees and their relatives are among the most important pollinators on Earth.",
     origin:
-      "",
+      "Hymenoptera appeared in the Triassic, with early forms resembling sawflies. The group diversified alongside flowering plants, and eusociality evolved independently in several lineages.",
     propulsion:
-      "",
+      "Powered flapping flight. The forewings and hindwings are coupled by tiny hooks (hamuli), so the two pairs beat as a single aerodynamic surface.",
     wings:
-      "",
-    wingAnatomyNotes: "",
-    taxonomy: "",
-    examples: [""],
-    gbif: { },
-    color: "",
-    softColor: "",
-    icon: "",
+      "Two pairs of membranous wings, the forewings larger than the hindwings. A row of hamuli on the hindwing hooks into the forewing during flight.",
+    wingAnatomyNotes: "Hamuli wing coupling, membranous wings, narrow wing base",
+    taxonomy: "Arthropoda › Insecta › Hymenoptera",
+    examples: ["Western honey bee", "Buff-tailed bumblebee", "Common wasp", "Turnip sawfly"],
+    gbif: { taxonKey: 1457 },
+    color: "#b45309",
+    softColor: "#fef3c7",
+    icon: "bee",
   },
   {
     id: "hemiptera",
-    name: "Hemiptera",
-    shortName: "Hemiptera",
-    tagline: "",
-    category: "",
-    flightType: "",
-    status: "",
+    name: "True Bugs & Hoppers",
+    shortName: "Bugs",
+    tagline: "A straw for a mouth, wings folded flat.",
+    category: "Insects",
+    flightType: "Flight",
+    status: "Living",
     description:
-      "",
+      "Hemiptera are the true bugs, cicadas, aphids, planthoppers, and shield bugs. They are defined by piercing-sucking mouthparts shaped into a rostrum, used to feed on plant sap or other animals. Many species have wings and can fly, though some, like many aphids, are wingless for part of their life cycle.",
     origin:
-      "",
+      "Hemiptera appeared in the Permian and diversified with the rise of seed plants. Their specialised mouthparts opened up plant-feeding niches that shaped both bugs and their hosts.",
     propulsion:
-      "",
+      "Powered flapping of the hindwings. In many true bugs the forewings act partly as covers, while in cicadas and hoppers both pairs are membranous and beat together.",
     wings:
-      "",
-    wingAnatomyNotes: "",
-    taxonomy: "",
-    examples: [""],
-    gbif: { },
-    color: "",
-    softColor: "",
-    icon: "",
+      "Two pairs of wings. In true bugs (Heteroptera) the forewings are hemelytra: hardened at the base and membranous at the tip, folded flat over the back. Cicadas and hoppers often hold membranous wings roof-like over the body.",
+    wingAnatomyNotes: "Hemelytra or membranous wings, rostrum, flat or roof-like fold",
+    taxonomy: "Arthropoda › Insecta › Hemiptera",
+    examples: ["Green shield bug", "Cicada", "Rose aphid", "Common froghopper"],
+    gbif: { taxonKey: 809 },
+    color: "#b45309",
+    softColor: "#fef3c7",
+    icon: "bug",
   },
   {
-    id: "Ommastrephinae",
+    id: "Ommastrephidae",
     name: "Flying squid",
     shortName: "Flying squid",
     tagline: "Jet propulsion, then wings of fin and arm.",

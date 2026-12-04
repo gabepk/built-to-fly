@@ -48,9 +48,6 @@ function InfoBlock({
           {icon}
         </span>
         <div>
-          <p className="text-[0.58rem] font-bold uppercase tracking-[0.2em] text-mist">
-            Field note {number}
-          </p>
           <h2 className="font-display text-2xl leading-tight text-ink">{title}</h2>
         </div>
       </div>
