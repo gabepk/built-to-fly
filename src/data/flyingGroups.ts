@@ -37,13 +37,13 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Flight",
     status: "Living",
     description:
-      "Birds are the most diverse living flyers. Their forelimbs are wings covered in asymmetric flight feathers, moved by powerful breast muscles. From hummingbirds hovering in place to condors riding thermals, birds have turned one basic structure into dozens of flight styles.",
+      "Birds are vertebrate animals constituting the class Aves, characterised by feathers, toothless beaked jaws, the laying of hard-shelled eggs, a high metabolic rate, a four-chambered heart, and a strong yet lightweight skeleton.",
     origin:
-      "Birds are living dinosaurs. Feathers evolved before flight; the asymmetric flight feather and a folded, half-moon wrist are the key innovations of the avian wing.",
+      "Birds are the only still existing members of Dinosauria, and are a type of paravian theropodf. Their Feathers evolved before flight, probably for camouflage and displaying purposes.",
     propulsion:
-      "Powered flapping, with gliding and soaring used by many species. Hummingbirds hover with a figure-of-eight stroke, while swifts and seabirds glide on long, narrow wings.",
+      "Powered flapping, with gliding and soaring used by many species.",
     wings:
-      "Feathered forelimbs with asymmetric flight feathers anchored to the hand and arm. Wing shape tracks habitat and lifestyle: short and rounded in forests, long and slender over the open sea.",
+      "Feathered forelimbs with asymmetric feathers anchored to the hand and arm. The wing shape tracks habitat and lifestyle: short and rounded in forests, long and slender over the open sea.",
     wingAnatomyNotes: "Asymmetric flight feathers, folded wrist, powerful breast muscles",
     taxonomy: "Chordata › Aves",
     examples: ["Common kingfisher", "Eurasian blackbird", "Common buzzard", "Barn swallow"],
@@ -54,20 +54,20 @@ export const FLYING_GROUPS: FlyingGroup[] = [
   },
   {
     id: "lepidoptera",
-    name: "Butterflies & moths",
+    name: "Butterflies & Moths",
     shortName: "Butterflies",
     tagline: "Wings built from a million tiny scales.",
     category: "Insects",
     flightType: "Flight",
     status: "Living",
     description:
-      "Butterflies and moths fly on wings covered in tiny overlapping scales. The scales give them colour, insulation and aerodynamic texture; large-winged species can also glide, and some migrate thousands of kilometres.",
+      "Lepidoptera order of winged insects which include butterflies and moths. have several distinctive features, especially colored scales that cover their bodies, large triangular wings, and a proboscis for drinking nectar.  Mating and egg-laying are normally near or on host plants for the larvae. Butterflies and moths undergo complete metamorphosis. The larva is called a caterpillar",
     origin:
-      "Scale-covered wings evolved within the Lepidoptera. Butterflies are a day-flying branch that arose from within the moths.",
+      "Lepidopterans first appeared in the fossil record at the Triassic-Jurassic boundary. They have coevolved with flowering plants since the angiosperm boom in the Cretaceous.",
     propulsion:
-      "Powered flapping, often with a clap-and-fling motion. Large species glide between beats, using their broad wings like an insect condor.",
+      "Powered flapping, often with a clap-and-fling motion.",
     wings:
-      "Two pairs of membranous wings densely covered in scales. The forewings and hindwings move together, driven by muscles in the thorax.",
+      "Two pairs of membranous wings densely covered in scales. The forewings and hindwings move together, driven by muscles in the thorax. The scales give them colour, insulation and aerodynamic texture. Large-winged species can also glide, and some migrate thousands of kilometres.",
     wingAnatomyNotes: "Overlapping scales, forewing and hindwing coupling, coiled proboscis",
     taxonomy: "Arthropoda › Insecta › Lepidoptera",
     examples: ["Peacock butterfly", "Silver-washed fritillary", "Hummingbird hawkmoth", "Common blue"],
@@ -85,13 +85,13 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Flight",
     status: "Living",
     description:
-      "Beetles are the most species-rich animal group on Earth, and most of them fly. Their front wings have hardened into protective cases called elytra, which lift out of the way to reveal the membranous flight wings beneath.",
+      "Beetles are insects that form the order Coleoptera. Their front pair of wings are hardened into wing-cases, elytra, distinguishing them from most other insects. They are found in almost every habitat except the sea and the polar regions, they interact with their ecosystems in several ways: beetles often feed on plants and fungi, break down animal and plant debris, and eat other invertebrates. Some species are serious agricultural pests",
     origin:
-      "Hardened forewings were a key innovation of the Coleoptera, protecting the body and helping beetles exploit new habitats from the Permian onwards.",
+      "Hardened forewings were a key innovation of the Coleoptera, protecting the hindwing and the body, helping beetles exploit new habitats",
     propulsion:
-      "Powered flapping of the hindwings, with the elytra held open as stabilisers. Some heavy-bodied beetles need a running start.",
+      "Powered flapping of the hindwings, with the elytra held open as stabilisers",
     wings:
-      "Hard elytra cover folded, membranous hindwings. The hindwings snap open for flight and fold away with a complex spring mechanism.",
+      "A hard forewing, called elytra, is a cover for the membranous hindwing. The hindwings snap open for flight and fold with a complex spring mechanism.",
     wingAnatomyNotes: "Protective elytra, folded hindwings, folding hinge and veins",
     taxonomy: "Arthropoda › Insecta › Coleoptera",
     examples: ["Seven-spot ladybird", "Stag beetle", "May bug", "Violet ground beetle"],
@@ -109,13 +109,13 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Flight",
     status: "Living",
     description:
-      "Flies fly on a single pair of wings. The hindwings have shrunk into club-like halteres, gyroscopic organs that sense rotation and give flies their uncanny agility. Mosquitoes, hoverflies and houseflies all share this trick.",
+      "Flies are the insets that form the order Diptera, named for the single pair of wings. Diptera is one of the major insect orders and of considerable ecological and human importance. Flies are major pollinators, second only to bees and their Hymenopteran relatives",
     origin:
       "The haltere is a modified hindwing. The Diptera diversified alongside flowering plants and now includes some of the most manoeuvrable insects alive.",
     propulsion:
-      "Powered flapping of the forewings. The halteres vibrate in antiphase and feed back on body rotation, enabling fast turns and hovering.",
+      "Powered flapping of the forewings. The halteres vibrate in antiphase and feedback on body rotation, enabling fast turns and balance.",
     wings:
-      "One pair of membranous forewings; the hindwings are reduced to small, knobbed halteres.",
+      "One pair of membranous forewings. The hindwings have evolved into halteres, organs that sense rotation, giving flies precise control of their flight",
     wingAnatomyNotes: "Membranous forewing, haltere, indirect flight muscles",
     taxonomy: "Arthropoda › Insecta › Diptera",
     examples: ["Hoverfly", "House fly", "Mosquito", "Crane fly"],
@@ -133,13 +133,13 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Glide",
     status: "Living",
     description:
-      "Most spiders are tied to the ground, but many small species can take to the air. They release gossamer threads that catch rising air — and the Earth's electric field — carrying them kilometres from home. It is less flight than a controlled drift, and one of the oldest aerial dispersal strategies on land.",
+      "Spiders (order Araneae) are air-breathing arthropods that have eight limbs. Many  species can take to the air and steer the direction of their arrival. Unlike insects, spiders do not have antennae. In all except the most primitive group, the Mesothelae, spiders have the most centralized nervous systems of all arthropods.",
     origin:
-      "Ballooning is a dispersal behaviour rather than a wing-driven innovation. It appears across several spider families, including sheet-weavers and crab spiders.",
+      "Ballooning is a dispersal behaviour, carrying them kilometres from home, when the environment is lacking food or safety. Ballooning first appeared in the Cretaceous era",
     propulsion:
-      "Ballooning, also called kiting: silk threads are spun into the breeze and electrostatic forces help lift the spider clear of the ground. Direction is mostly at the mercy of the wind.",
+      "Silk threads are spun into the air and electrostatic forces help lift the spider clear of the ground. Some species can steer their direction, but most stay at the mercy of the wind.",
     wings:
-      "No wings at all. The silk itself is the airfoil and drag line — a bundle of threads that increases surface area and catches the wind.",
+      "No wings",
     wingAnatomyNotes: "Gossamer silk threads, spinnerets, electrostatic charge",
     taxonomy: "Arthropoda › Arachnida › Araneae",
     examples: ["Linyphiidae sheet-weavers", "Crab spiders", "Garden orb-weavers"],
@@ -149,17 +149,17 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     icon: "spider",
   },
   {
-    id: "odonata",
-    name: "Dragonflies & damselflies",
+    id: "Palaeoptera",
+    name: "Dragonflies & Mayflies",
     shortName: "Dragonflies",
     tagline: "Four wings, each flying its own way.",
     category: "Insects",
     flightType: "Flight",
     status: "Living",
     description:
-      "Dragonflies and damselflies are among the oldest flying insects, and among the most accomplished. Their four wings beat independently, letting them hover, reverse and intercept prey in mid-air with extraordinary precision.",
+      "The name Palaeoptera ((palaiós 'old') + pterón 'wing')) has been traditionally applied to those ancestral groups of winged insects (most of them extinct) that lack the ability to fold the wings. Folding was a later innovation that protected the wings and allowed specialisation. Current living palaeopteran lineages are Ephemeroptera (mayflies) and Odonata (dragonflies and damselflies).",
     origin:
-      "Insects were the first animals to fly, around 330 million years ago. Odonata belong to the Palaeoptera, an ancient lineage that cannot fold its wings flat over the body.",
+      "Palaeoptera are generally considered as the most primitive of the winged insects",
     propulsion:
       "Direct, powered flapping. Each of the four wings has its own muscles, allowing independent control of stroke amplitude and angle.",
     wings:
@@ -181,7 +181,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Flight",
     status: "Living",
     description:
-      "Bats are the only mammals capable of true flight. Their wings are hands: four elongated fingers support a membrane that stretches to the body and legs, while the thumb stays free as a climbing hook.",
+      "Bats are the only mammals capable of true flight. Bats consume insect pests, reducing the need for pesticides and other insect management measures. Due to their physiology, bats are one type of animal that acts as a natural reservoir of many pathogens, such as rabies, and since they are highly mobile, social, and long-lived, they can readily spread disease among themselves ad other.",
     origin:
       "Bats appear abruptly in the fossil record, already flighted, around 50 million years ago. Flight and echolocation probably evolved together in the ancestor of living bats.",
     propulsion:
@@ -205,13 +205,13 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Flight",
     status: "Extinct",
     description:
-      "Pterosaurs were the first vertebrates to fly, taking to the air more than 220 million years ago. Their wing was a leathery membrane stretched along an enormously elongated fourth finger — a design unlike anything alive today.",
+      "Pterosaurs were the first vertebrates to fly, more than 220 million years ago. They Pterosaurs began small and lightweighted but later got bigger, possibly because small niches were taken over by birds. They went extinct at the end of the Cretaceous. Most fossils were located in Brazil and Asia.",
     origin:
-      "Pterosaurs were archosaurs close to the dinosaur line, possibly descending from small, tree-living lagerpetid relatives. They were already fully flighted in the oldest fossils.",
+      "Pterosaurs were close to the dinosaur line, possibly descending from lagerpetid, a small, tree-living, jumping dinosaurs. They were already fully flighted in the oldest fossils, but the intermediate species probably only glided.",
     propulsion:
-      "Powered flapping. Large azhdarchids may have combined flapping with soaring and stork-like ground foraging.",
+      "Powered flapping.",
     wings:
-      "A membrane stretched from the fourth finger to the body, stiffened by actinofibrils, with a pteroid bone supporting the forward propatagium.",
+      "A skin membrane stretched between the body and the fourth finger - which became as thick as the arm bones.",
     wingAnatomyNotes: "Elongated fourth finger, actinofibrils, pteroid bone, propatagium",
     taxonomy: "Chordata › Reptilia › Pterosauria",
     examples: ["Eudimorphodon", "Pterodactylus", "Quetzalcoatlus"],
@@ -229,13 +229,13 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Glide",
     status: "Living",
     description:
-      "Flying fish escape predators by launching from the surface and gliding on wing-like pectoral fins. Some species can stay airborne for hundreds of metres, and a few use the lower tail lobe to taxi back into the air for a second glide.",
+      "The Exocoetidae are a family nown colloquially as flying fish due to their ability to launch themselves to the air and glide. Some species can stay airborne for hundreds of metres, and a few use the lower tail lobe to taxi back into the air for a second glide.",
     origin:
-      "An escape strategy that evolved in the open ocean. Enlarged pectoral fins became airfoils, while the tail still supplies thrust at the water's surface.",
+      "This gliding mechanism has evolved probably to escape from underwater predators. Pectoral fins became airfoils, while the tail still supplies thrust at the water's surface.",
     propulsion:
-      "A powerful tail-driven leap from the water, followed by passive gliding. The tail may dip back in to boost another glide.",
+      "A powerful leap from the water, followed by passive gliding. He does not count it as flight because the tail touches the water and there's no self propulsion",
     wings:
-      "Enlarged pectoral fins form the main wings. In some species enlarged pelvic fins form a smaller rear wing pair.",
+      "Enlarged pectoral fins form the main wings. In some species, enlarged pelvic fins form a smaller rear pair of wings.",
     wingAnatomyNotes: "Enlarged pectoral fins, pelvic fins, asymmetric tail lobe",
     taxonomy: "Chordata › Actinopterygii › Beloniformes › Exocoetidae",
     examples: ["Exocoetus", "Cypselurus", "Cheilopogon"],
@@ -253,13 +253,13 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Glide",
     status: "Living",
     description:
-      "True flying squirrels do not fly — they glide. A furry membrane from wrist to ankle opens into a parachute, and a small wrist bone helps hold its leading edge taut. Some species can cover more than 100 metres between trees.",
+      "The Pteromyini, known as flying squirrels, are a tribe of 50 species of squirrels in the family Sciuridae. Despite their name, they are not in fact capable of full flight in the same way as birds or bats, but they are able to glide from one tree to another. Some species can cover more than 100 metres between trees.",
     origin:
-      "One of four independent origins of hand-to-foot gliding membranes among mammals, all in tree-dwelling lineages.",
+      "This is one out of others independent origins of hand-to-foot gliding membranes among mammals, all in tree-dwelling lineages.",
     propulsion:
-      "Leaping and gliding. The tail acts as a rudder and brake, and the membrane can be adjusted in flight.",
+      "Jumping and gliding from tree to tree.",
     wings:
-      "A patagium stretched between the forelimbs and hindlimbs, supported at the wrist by a styliform bone.",
+      "A furred skin membrane (patagium) stretched between the forelimbs and hindlimbs, supported at the wrist by a styliform bone.",
     wingAnatomyNotes: "Patagium, styliform wrist bone, rudder tail",
     taxonomy: "Chordata › Mammalia › Rodentia › Sciuridae › Pteromyini",
     examples: ["Siberian flying squirrel", "Southern flying squirrel", "Japanese giant flying squirrel"],
@@ -270,18 +270,18 @@ export const FLYING_GROUPS: FlyingGroup[] = [
   },
   {
     id: "petaurus",
-    name: "Sugar gliders",
-    shortName: "Sugar gliders",
+    name: "Possum gliders",
+    shortName: "Possum gliders",
     tagline: "A marsupial answer to the same problem.",
     category: "Mammals",
     flightType: "Glide",
     status: "Living",
     description:
-      "Sugar gliders are small marsupials from Australia and New Guinea. They glide between trees on a membrane that runs from the fifth finger to the hind foot, using their tail as a rudder and their large eyes to judge the next landing.",
+      "The genus Petaurus contains flying phalangers or wrist-winged gliders, a group of small arboreal marsupials possums native to Australia, New Guinea, and surrounding islands. All are omnivores and they are typically nocturnal and small ",
     origin:
-      "A separate marsupial origin of the same hand-to-foot gliding solution, shared with other petaurids.",
-    propulsion: "Jumping and unpowered gliding from tree to tree.",
-    wings: "A patagium from the forelimbs to the hindlimbs, with the tail steering.",
+      "This is one out of others independent origins of hand-to-foot gliding membranes among mammals, all in tree-dwelling lineages.",
+    propulsion: "Jumping and gliding from tree to tree.",
+    wings: "A furred skin membrane (patagium) stretched between the forelimbs and hindlimbs, supported at the wrist by a styliform bone.",
     wingAnatomyNotes: "Patagium, fifth-finger attachment, rudder tail",
     taxonomy: "Chordata › Mammalia › Diprotodontia › Petauridae › Petaurus",
     examples: ["Sugar glider", "Squirrel glider", "Mahogany glider"],
@@ -299,13 +299,13 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Glide",
     status: "Living",
     description:
-      "Draco lizards live in Southeast Asian forests and glide on wings built from their own ribs. Long, elongated ribs fan out a skin membrane on each side of the body, turning a fall into a controlled glide of up to 60 metres.",
+      "Draco is a genus of the Agamid family lizards that are also known as flying lizards, flying dragons or gliding lizards. Draco lizards glide on wings built from their own ribs, turning a fall into a controlled glide of up to 60 metres. They are arboreal insectivores.",
     origin:
-      "Rib-supported gliding evolved in tree-dwelling agamid lizards — a living example of a body plan also seen in Triassic fossils.",
+      "Rib-supported gliding evolved in tree-dwelling agamid lizards — a living example of a body also seen in Triassic fossils.",
     propulsion:
-      "Jumping from a trunk, followed by unpowered gliding with steering via the tail and membrane.",
+      "Jumping and gliding from tree to tree.",
     wings:
-      "Patagial membranes stretched over elongated dorsal ribs. The wings fold away when the lizard is climbing.",
+      "Side wings from elongated dorsal ribs with membrane in between the bones. The wings fold when the lizard is climbing.",
     wingAnatomyNotes: "Elongated dorsal ribs, patagial membrane, steering tail",
     taxonomy: "Chordata › Reptilia › Squamata › Agamidae › Draco",
     examples: ["Draco volans", "Draco sumatranus", "Draco blanfordii"],
@@ -323,10 +323,10 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Glide",
     status: "Living",
     description:
-      "Agalychnis spurrelli — the gliding leaf frog — lives in the rainforest canopy of Central and South America. When it leaps, its huge webbed hands and feet spread like parachutes, slowing the fall and letting it steer between trees.",
+      "Agalychnis is a genus of tree frogs native to North/Central/South American forests. When it leaps, its huge webbed hands and feet spread like parachutes, slowing the fall and letting it steer between trees. During breeding periods, they gather around ponds to deposit their eggs. While they primarily remain in the trees, they occasionally descend for reproductive purposes",
     origin:
       "An arboreal amphibian adaptation: large toe discs for climbing and extensive webbing for controlled descent.",
-    propulsion: "Jumping from the canopy, then gliding and parachuting without powered flapping.",
+    propulsion: "Jumping and gliding",
     wings:
       "Webbed hands and feet with adhesive toe discs act as parachutes and steering surfaces.",
     wingAnatomyNotes: "Webbed hands and feet, adhesive toe discs",
@@ -338,79 +338,55 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     icon: "frog",
   },
   {
-    id: "ephemeroptera",
-    name: "Mayflies",
-    shortName: "Mayflies",
-    tagline: "An adult life measured in hours.",
-    category: "Insects",
-    flightType: "Flight",
-    status: "Living",
+    id: "hymenoptera",
+    name: "Hymenoptera",
+    shortName: "Hymenoptera",
+    tagline: "",
+    category: "",
+    flightType: "",
+    status: "",
     description:
-      "Mayflies spend most of their lives as aquatic nymphs, then emerge for a brief winged adulthood measured in hours or days. Their delicate wings are held upright at rest and cannot fold back over the body.",
+      "",
     origin:
-      "An ancient Palaeoptera lineage, sister to the dragonflies. Winged mayflies appear in the fossil record by the Carboniferous.",
+      "",
     propulsion:
-      "Powered flapping, often in a slow, buoyant flight. Some species swarm in huge columns above rivers at dusk.",
+      "",
     wings:
-      "Two large, triangular, membranous forewings held vertically; hindwings are reduced or absent.",
-    wingAnatomyNotes: "Vertical membranous forewings, reduced hindwings, non-folding",
-    taxonomy: "Arthropoda › Insecta › Ephemeroptera",
-    examples: ["Common mayfly", "Blue-winged olive", "Green drake"],
-    gbif: { taxonKey: 1225 },
-    color: "#2563eb",
-    softColor: "#dbeafe",
-    icon: "bug",
+      "",
+    wingAnatomyNotes: "",
+    taxonomy: "",
+    examples: [""],
+    gbif: { },
+    color: "",
+    softColor: "",
+    icon: "",
   },
   {
-    id: "blattodea",
-    name: "Cockroaches & termites",
-    shortName: "Cockroaches",
-    tagline: "Leathery covers for hidden wings.",
-    category: "Insects",
-    flightType: "Flight",
-    status: "Living",
+    id: "hemiptera",
+    name: "Hemiptera",
+    shortName: "Hemiptera",
+    tagline: "",
+    category: "",
+    flightType: "",
+    status: "",
     description:
-      "Cockroaches and termites share a leathery first pair of wings called tegmina. In cockroaches these protect the delicate flight wings beneath; in most termites, only the reproductive castes ever grow wings.",
+      "",
     origin:
-      "An ancient winged lineage. Termites evolved from wood-eating cockroach ancestors and later lost wings in their worker castes.",
+      "",
     propulsion:
-      "Powered flapping. Many cockroaches are fast, clumsy fliers that use their wings mainly for short escapes.",
+      "",
     wings:
-      "Leathery tegmina cover the membranous hindwings, which fold fan-like beneath them.",
-    wingAnatomyNotes: "Leathery tegmina, fan-folded hindwings",
-    taxonomy: "Arthropoda › Insecta › Blattodea",
-    examples: ["German cockroach", "Common wood cockroach", "Drywood termite"],
-    gbif: { taxonKey: 800 },
-    color: "#92400e",
-    softColor: "#fef3c7",
-    icon: "bug",
+      "",
+    wingAnatomyNotes: "",
+    taxonomy: "",
+    examples: [""],
+    gbif: { },
+    color: "",
+    softColor: "",
+    icon: "",
   },
   {
-    id: "strepsiptera",
-    name: "Twisted-wing parasites",
-    shortName: "Twisted-wing parasites",
-    tagline: "Halteres, but the other way around.",
-    category: "Insects",
-    flightType: "Flight",
-    status: "Living",
-    description:
-      "Twisted-wing parasites are tiny, bizarre insects that parasitise other insects. Only adult males fly; their hindwings do the work while the forewings are reduced to twisted, club-like halteres — the mirror image of flies.",
-    origin:
-      "An independent evolution of halteres, using the forewings rather than the hindwings as gyroscopic organs.",
-    propulsion:
-      "Powered flapping of the hindwings. Short, wandering flights in search of mates.",
-    wings:
-      "Membranous hindwings; the forewings are reduced to twisted halteres.",
-    wingAnatomyNotes: "Hindwing flight pair, twisted forewing halteres",
-    taxonomy: "Arthropoda › Insecta › Strepsiptera",
-    examples: ["Stylops", "Elenchus", "Mengenilla"],
-    gbif: { taxonKey: 1227 },
-    color: "#e11d48",
-    softColor: "#ffe4e6",
-    icon: "bug",
-  },
-  {
-    id: "ommastrephidae",
+    id: "Ommastrephinae",
     name: "Flying squid",
     shortName: "Flying squid",
     tagline: "Jet propulsion, then wings of fin and arm.",
@@ -418,11 +394,11 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     flightType: "Glide",
     status: "Living",
     description:
-      "A few oceanic squid can leave the water entirely. They shoot themselves into the air with jet propulsion, spread their fins and arms like wings, and glide for tens of metres — one of the only invertebrates besides insects that may truly fly.",
+      "Ommastrephidae is a family of squids. Two subfamilies, Ommastrephinae and Todarodinae, contain squids that developed the ability to fly. They shoot themselves into the air with jet propulsion, spread their fins and arms like wings, and glide for tens of metres — one of the only invertebrates besides insects that can truly fly.",
     origin:
       "An escape behaviour in the open ocean. No fossil record preserves the transition.",
     propulsion:
-      "Jet propulsion from the siphon at take-off, followed by gliding. The fins and arms provide lift.",
+      "Jet propulsion from the siphon at take-off, followed by gliding. The fins and arms provide lift. They meet all three criteria (lift, direction, active thrust), making them a possible second invertebrate flier",
     wings:
       "Lateral fins form the main gliding surfaces; the spread arms add lift and stability.",
     wingAnatomyNotes: "Lateral fins, spread arms, siphon jet",

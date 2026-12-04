@@ -328,6 +328,9 @@ export function SpeciesPage() {
             for each group, filtered to present occurrences in {country.name}.
           </p>
           <p>
+            * Only insects with more than 100.000 species are being displayd.
+          </p>
+          <p>
             * The count number reflect recorded taxa, not a claim that every species has been observed flying.
           </p>
           <p>
