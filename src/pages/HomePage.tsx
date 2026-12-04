@@ -107,7 +107,7 @@ export function HomePage() {
           <div className="animate-rise">
 
             <h1 className="mt-5 font-display text-[clamp(3.6rem,8.5vw,6.9rem)] leading-[0.9] tracking-[-0.02em] text-ink">
-              Built <span className="italic text-brand-700"> to fly.</span>
+              Built <span className="italic text-brand-700"> to fly</span>
             </h1>
 
             <p className="mt-7 max-w-lg text-base leading-relaxed text-ink-soft sm:text-lg">
