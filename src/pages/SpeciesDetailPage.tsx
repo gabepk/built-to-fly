@@ -243,6 +243,15 @@ export function SpeciesDetailPage() {
               <h1 className="mt-4 max-w-3xl font-display text-[clamp(3rem,6.8vw,5.8rem)] leading-[0.9] tracking-[-0.02em] text-ink">
                 {group.name}
               </h1>
+
+              <div>
+                  <dt className="text-[0.56rem] font-bold uppercase tracking-[0.16em] text-mist">
+                    Taxonomy
+                  </dt>
+                  <dd className="mt-1 text-sm font-semibold leading-relaxed text-ink">
+                    {group.taxonomy}
+                  </dd>
+                </div>
             </div>
           </div>
         </div>
@@ -304,49 +313,7 @@ export function SpeciesDetailPage() {
             </InfoBlock>
           </article>
 
-          <aside className="space-y-4 lg:sticky">
-            <div className="soft-card p-6">
-              <dl className="mt-4 space-y-4">
-                <div>
-                  <dt className="text-[0.56rem] font-bold uppercase tracking-[0.16em] text-mist">
-                    Taxonomy
-                  </dt>
-                  <dd className="mt-1 text-sm font-semibold leading-relaxed text-ink">
-                    {group.taxonomy}
-                  </dd>
-                </div>
-                <div className="grid grid-cols-2 gap-3">
-                  <div>
-                    <dt className="text-[0.56rem] font-bold uppercase tracking-[0.16em] text-mist">
-                      Flight
-                    </dt>
-                    <dd className="mt-1 text-sm font-bold text-ink">{group.flightType}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-[0.56rem] font-bold uppercase tracking-[0.16em] text-mist">
-                      Status
-                    </dt>
-                    <dd className="mt-1 text-sm font-bold text-ink">{group.status}</dd>
-                  </div>
-                </div>
-                <div>
-                  <dt className="text-[0.56rem] font-bold uppercase tracking-[0.16em] text-mist">
-                    Examples
-                  </dt>
-                  <dd className="mt-2 flex flex-wrap gap-1.5">
-                    {group.examples.map((example) => (
-                      <span
-                        key={example}
-                        className="rounded-full bg-brand-50 px-2.5 py-1 text-[0.65rem] font-semibold text-brand-800"
-                      >
-                        {example}
-                      </span>
-                    ))}
-                  </dd>
-                </div>
-              </dl>
-            </div>
-          </aside>
+          
         </div>
       </section>
 

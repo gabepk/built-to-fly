@@ -302,20 +302,14 @@ export function SpeciesPage() {
             </div>
             <div className="mt-5 flex flex-wrap gap-2">
               {absent.map((group) => (
-                <Link
-                  key={group.id}
-                  to={`/species/${group.id}`}
-                  className="group inline-flex items-center gap-2 rounded-full border border-line bg-white py-1.5 pl-2 pr-3.5 text-xs font-semibold text-ink-soft transition-colors hover:border-brand-300 hover:bg-brand-50 hover:text-ink"
-                >
-                  <span
-                    className="grid h-6 w-6 place-items-center rounded-full"
-                    style={{ backgroundColor: group.softColor, color: group.color }}
-                  >
-                    <GroupGlyph icon={group.icon} className="h-3.5 w-3.5" />
-                  </span>
-                  {group.name}
-                  <ArrowUpRight className="h-3 w-3 text-mist transition group-hover:text-brand-600" />
-                </Link>
+                  <div className="group inline-flex items-center gap-2 rounded-full border border-line bg-white py-1.5 pl-2 pr-3.5 text-xs font-semibold text-ink-soft">
+                    <span className="grid h-6 w-6 place-items-center rounded-full"
+                      style={{ backgroundColor: group.softColor, color: group.color }}
+                    >
+                      <GroupGlyph icon={group.icon} className="h-3.5 w-3.5" />
+                    </span>
+                    {group.name}
+                  </div>
               ))}
             </div>
           </div>
