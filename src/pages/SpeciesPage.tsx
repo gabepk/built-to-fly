@@ -195,8 +195,19 @@ export function SpeciesPage() {
       <section className="relative">
         <div className="container-page relative py-12 sm:py-12">
           <div className="font-display text-[clamp(2.2rem,6.4vw,3.4rem)] leading-[0.9] text-ink">
-              <h1 className="">
-                There are {initialLoading ? "—" : formatNumber(totalSpecies)} species sharing the sky in {country.name}
+              <h1>
+                There are{" "}
+                <span className="italic text-brand-700">
+                  {loading ? (
+                    <span className="inline-flex items-center" aria-label="Counting species">
+                      <LoaderCircle className="h-[0.75em] w-[0.75em] animate-spin" style={{ animation: "spin 1s linear infinite" }} />
+                    </span>
+                  ) : (
+                    formatNumber(totalSpecies)
+                  )}{" "}
+                  unique species
+                </span>{" "}
+                sharing the sky in {country.name}
               </h1>
           </div>
         </div>
@@ -204,12 +215,15 @@ export function SpeciesPage() {
 
       <section className="container-page py-8 sm:py-2">
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 text-xl font-semibold text-ink-soft">
-            <span className="grid h-6 w-6 place-items-center rounded-full text-brand-700">
+          <div className="flex flex-wrap items-center gap-3 text-[0.68rem] font-bold uppercase tracking-[0.12em] text-ink-soft">
+            <span className="inline-flex items-center gap-1.5">
+              <span className="h-3 w-3 rounded-full border-2 border-ink-soft bg-white" />
+              Fly
             </span>
-            {initialLoading
-              ? ""
-              : `${loading ? "Still counting . . ." : ""}`}
+            <span className="inline-flex items-center gap-1.5">
+              <span className="h-3 w-3 rounded-full border-2 border-dashed border-ink-soft bg-white" />
+              Glide
+            </span>
           </div>
           {(failed.length > 0 || error) && !loading && (
             <button

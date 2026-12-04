@@ -216,11 +216,6 @@ function PhotoCard({
           </span>
         )}
 
-        {!answered && (
-          <span className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-2.5 py-1 text-[0.55rem] font-bold uppercase tracking-[0.12em] text-ink-soft">
-            <ImageIcon className="h-3 w-3" /> GBIF photo
-          </span>
-        )}
       </div>
 
       {answered && (
@@ -365,36 +360,6 @@ export function QuizPage() {
 
   return (
     <div>
-      <section className="relative border-b border-line">
-        <div className="container-page relative py-12 sm:py-16">
-          <div className="mx-auto max-w-3xl text-center">
-            <p className="eyebrow">Field quiz</p>
-            <h1 className="mt-4 font-display text-[clamp(3.1rem,6.2vw,5.4rem)] leading-[0.9] tracking-[-0.02em] text-ink">
-              Can you match
-              <br />
-              the <span className="italic text-brand-700">adaptation?</span>
-            </h1>
-            <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-ink-soft">
-              Five rounds, two photographs each. Read a clue about a flying group — its origin,
-              propulsion or wings — then pick the animal it describes.
-            </p>
-            <div className="mt-7 flex flex-wrap items-center justify-center gap-2">
-              {[
-                { icon: Sparkles, label: "5 rounds" },
-                { icon: ImageIcon, label: "2 live photos" },
-                { icon: Compass, label: country.name },
-              ].map(({ icon: Icon, label }) => (
-                <span
-                  key={label}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.1em] text-ink-soft"
-                >
-                  <Icon className="h-3.5 w-3.5 text-brand-700" /> {label}
-                </span>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
 
       <section className="container-page py-8 sm:py-12">
         <div className="mx-auto max-w-4xl">
@@ -435,16 +400,9 @@ export function QuizPage() {
                 <div className="px-5 py-6 sm:px-7 sm:py-8">
                   <div className="grid gap-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-start">
                     <div>
-                      <p className="text-[0.6rem] font-bold uppercase tracking-[0.18em] text-mist">
-                        Field clue {String(index + 1).padStart(2, "0")}
-                      </p>
                       <blockquote className="mt-3 font-display text-[clamp(1.6rem,2.6vw,2.3rem)] leading-[1.13] text-ink">
                         “{currentRound.clue}”
                       </blockquote>
-                      <p className="mt-4 flex items-center gap-2 text-[0.7rem] font-semibold text-mist">
-                        <Sparkles className="h-3.5 w-3.5 text-brand-500" />
-                        Which flying group does this describe?
-                      </p>
                     </div>
 
                     <div className="grid grid-cols-2 gap-3">
@@ -490,7 +448,6 @@ export function QuizPage() {
                           {answeredCorrectly ? (
                             <>
                               This is <strong className="text-ink">{targetGroup?.name}</strong>.
-                              Clue matched.
                             </>
                           ) : (
                             <>
@@ -506,7 +463,7 @@ export function QuizPage() {
                         onClick={next}
                         className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-ink px-4 py-2.5 text-[0.72rem] font-bold text-white transition hover:bg-brand-900"
                       >
-                        {isLastRound ? "See results" : "Next round"}
+                        {isLastRound ? "See results" : "Next question"}
                         <ArrowRight className="h-3.5 w-3.5" />
                       </button>
                     </div>
@@ -520,35 +477,26 @@ export function QuizPage() {
                 <div>
                   {phase === "idle" && (
                     <>
-                      <p className="text-[0.62rem] font-bold uppercase tracking-[0.2em] text-mist">
-                        Ready when you are
-                      </p>
                       <h2 className="mt-3 font-display text-4xl leading-[0.95] text-ink sm:text-5xl">
-                        One clue.
-                        <br />
-                        Two <span className="italic text-brand-700">flyers.</span>
+                        Guess who's flying
                       </h2>
                       <p className="mt-4 max-w-md text-sm leading-relaxed text-ink-soft">
-                        Photographs come live from GBIF, the clue from the field notes. You have
-                        five rounds to read the anatomy and choose the right animal.
+                        Let's test your ability to match the type of flight or glide to the respective animal
                       </p>
                       <button
                         type="button"
                         onClick={start}
                         className="mt-6 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-bold text-white transition hover:bg-brand-900"
                       >
-                        <Play className="h-4 w-4" /> PLAY Q&amp;A
+                        <Play className="h-4 w-4" /> PLAY QUIZ
                       </button>
-                      <p className="mt-3 text-[0.62rem] font-semibold text-mist">
-                        Photos load group by group — this can take a moment.
-                      </p>
                     </>
                   )}
 
                   {phase === "loading" && (
                     <>
                       <p className="text-[0.62rem] font-bold uppercase tracking-[0.2em] text-mist">
-                        Preparing the field round
+                        Preparing the round
                       </p>
                       <h2 className="mt-3 font-display text-4xl leading-[0.95] text-ink sm:text-5xl">
                         Collecting
@@ -610,10 +558,10 @@ export function QuizPage() {
                           <RefreshCw className="h-4 w-4" /> Play again
                         </button>
                         <Link
-                          to="/species"
+                          to="/"
                           className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-5 py-3 text-sm font-bold text-ink-soft transition hover:border-brand-300 hover:text-ink"
                         >
-                          <Compass className="h-4 w-4" /> Species index
+                          <Compass className="h-4 w-4" /> Explore Species
                         </Link>
                       </div>
                     </>
@@ -641,65 +589,6 @@ export function QuizPage() {
                     </>
                   )}
                 </div>
-
-                <div className="relative hidden md:block">
-                  <div className="rounded-2xl border border-line bg-brand-50 p-5">
-                    {phase === "results" ? (
-                      <div className="flex flex-col items-center justify-center py-8 text-center">
-                        <span className="grid h-20 w-20 place-items-center rounded-full bg-white text-amber-500">
-                          <Trophy className="h-9 w-9" />
-                        </span>
-                        <p className="mt-4 font-display text-6xl leading-none text-ink">
-                          {score}
-                          <span className="text-2xl text-mist">/{rounds.length}</span>
-                        </p>
-                        <p className="mt-2 text-[0.6rem] font-bold uppercase tracking-[0.16em] text-mist">
-                          adaptations matched
-                        </p>
-                      </div>
-                    ) : (
-                      <div className="space-y-3">
-                        {[
-                          {
-                            icon: Sparkles,
-                            title: "Read the clue",
-                            text: "Origin, propulsion or wing anatomy — one sentence at a time.",
-                          },
-                          {
-                            icon: ImageIcon,
-                            title: "Compare the photos",
-                            text: "Two real GBIF observations, drawn from different groups.",
-                          },
-                          {
-                            icon: Trophy,
-                            title: "Match five rounds",
-                            text: "Pick the animal that belongs to the clue and build your score.",
-                          },
-                        ].map(({ icon: Icon, title, text }, stepIndex) => (
-                          <div
-                            key={title}
-                            className="flex items-start gap-3 rounded-2xl border border-line bg-white p-3.5"
-                          >
-                            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-brand-100 text-brand-700">
-                              <Icon className="h-4 w-4" />
-                            </span>
-                            <div>
-                              <p className="text-[0.7rem] font-bold text-ink">
-                                {String(stepIndex + 1).padStart(2, "0")} · {title}
-                              </p>
-                              <p className="mt-0.5 text-[0.7rem] leading-relaxed text-ink-soft">
-                                {text}
-                              </p>
-                            </div>
-                          </div>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                  <p className="mt-3 text-center text-[0.6rem] font-semibold text-mist">
-                    Photographs © their GBIF recorders · licences vary
-                  </p>
-                </div>
               </div>
             )}
           </div>
@@ -722,19 +611,7 @@ export function QuizPage() {
                 <p className="text-[0.58rem] font-bold uppercase tracking-[0.16em] text-mist">
                   Study first
                 </p>
-                <p className="mt-1 font-display text-2xl text-ink">The wing atlas</p>
-              </div>
-              <ArrowUpRight className="h-5 w-5 text-brand-700 transition" />
-            </Link>
-            <Link
-              to="/species"
-              className="group flex items-center justify-between gap-4 rounded-2xl border border-line bg-white px-5 py-4 transition-colors hover:border-brand-300 hover:bg-cloud"
-            >
-              <div>
-                <p className="text-[0.58rem] font-bold uppercase tracking-[0.16em] text-mist">
-                  Read the notes
-                </p>
-                <p className="mt-1 font-display text-2xl text-ink">The species index</p>
+                <p className="mt-1 font-display text-2xl text-ink">Learn about the different types of wings</p>
               </div>
               <ArrowUpRight className="h-5 w-5 text-brand-700 transition" />
             </Link>

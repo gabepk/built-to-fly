@@ -14,7 +14,7 @@ export function Logo({ compact = false, inverted = false }: LogoProps) {
     >
       <span className="leading-none">
         <span>
-          Home
+          Explore Species
         </span>
       </span>
     </Link>

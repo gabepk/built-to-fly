@@ -238,6 +238,8 @@ function CountryBubble({
 export function MapPage() {
   const [selectedId, setSelectedId] = useState("aves");
   const group = groupById(selectedId) ?? FLYING_GROUPS[0];
+  const flightGroups = FLYING_GROUPS.filter((flyingGroup) => flyingGroup.flightType === "Flight");
+  const glidingGroups = FLYING_GROUPS.filter((flyingGroup) => flyingGroup.flightType === "Glide");
   const [visible, setVisible] = useState<string[]>([]);
   const [zoom, setZoom] = useState(START_ZOOM);
   const [focus, setFocus] = useState<FocusTarget | null>(null);
@@ -273,31 +275,55 @@ export function MapPage() {
           <div className="flex items-center gap-2">
             <Layers className="h-4 w-4 text-brand-700" />
             <h1 className="text-[0.66rem] font-bold uppercase tracking-[0.16em] text-ink">
-              Choose one flying group
+              Choose a group
             </h1>
           </div>
 
-          <div className="mt-3 flex gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible">
-            {FLYING_GROUPS.map((flyingGroup) => {
-              const active = flyingGroup.id === group.id;
-              return (
-                <button
-                  key={flyingGroup.id}
-                  type="button"
-                  onClick={() => setSelectedId(flyingGroup.id)}
-                  aria-pressed={active}
-                  className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-[0.68rem] font-bold transition ${
-                    active
-                      ? "border-transparent text-white"
-                      : "border-line bg-white text-ink-soft hover:border-brand-300 hover:bg-brand-50 hover:text-ink"
-                  }`}
-                  style={active ? { backgroundColor: flyingGroup.color } : undefined}
-                >
-                  <GroupGlyph icon={flyingGroup.icon} className="h-3.5 w-3.5" />
-                  {flyingGroup.shortName}
-                </button>
-              );
-            })}
+          <div className="mt-3 grid gap-4 sm:grid-cols-2">
+            {[
+              { title: "Fly", groups: flightGroups },
+              { title: "Glide", groups: glidingGroups },
+            ].map((column) => (
+              <div key={column.title}>
+                <p className="mb-2 text-[0.58rem] font-bold uppercase tracking-[0.14em] text-mist">
+                  {column.title}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {column.groups.map((flyingGroup) => {
+                    const active = flyingGroup.id === group.id;
+                    const extinct = flyingGroup.status === "Extinct";
+                    return (
+                      <button
+                        key={flyingGroup.id}
+                        type="button"
+                        onClick={() => setSelectedId(flyingGroup.id)}
+                        aria-pressed={active}
+                        className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[0.68rem] font-bold transition ${
+                          active
+                            ? "border-transparent text-white"
+                            : extinct
+                              ? "border-slate-300 bg-slate-100 text-slate-600 hover:border-slate-400 hover:bg-slate-200 hover:text-ink"
+                              : "border-line bg-white text-ink-soft hover:border-brand-300 hover:bg-brand-50 hover:text-ink"
+                        }`}
+                        style={active ? { backgroundColor: flyingGroup.color } : undefined}
+                      >
+                        <GroupGlyph icon={flyingGroup.icon} className="h-3.5 w-3.5" />
+                        {flyingGroup.shortName}
+                        {extinct && (
+                          <span
+                            className={`rounded-full px-1.5 py-0.5 text-[0.52rem] font-bold uppercase tracking-[0.08em] ${
+                              active ? "bg-white/20 text-white" : "bg-slate-200 text-slate-500"
+                            }`}
+                          >
+                            Fossil
+                          </span>
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -345,21 +371,10 @@ export function MapPage() {
               ) : (
                 <span />
               )}
-
-              <button
-                type="button"
-                onClick={focusLuxembourg}
-                className="pointer-events-auto inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1.5 text-[0.6rem] font-bold text-ink transition-colors hover:bg-brand-50"
-              >
-                <LocateFixed className="h-3.5 w-3.5 text-brand-700" /> Luxembourg
-              </button>
             </div>
 
             <div className="pointer-events-none absolute bottom-3 left-3 z-[500] hidden sm:block">
               <div className="inline-flex items-center gap-3 rounded-full border border-line bg-white px-3 py-1.5">
-                <span className="text-[0.5rem] font-bold uppercase tracking-[0.12em] text-mist">
-                  Circle size
-                </span>
                 {[
                   { size: 6, label: "10" },
                   { size: 10, label: "500" },
@@ -378,15 +393,6 @@ export function MapPage() {
                     <span className="text-[0.52rem] font-bold text-ink-soft">{label}</span>
                   </span>
                 ))}
-                <span className="text-[0.5rem] font-semibold text-mist">species</span>
-                <span className="h-3 w-px bg-line" />
-                <span className="inline-flex items-center gap-1">
-                  <span
-                    className="inline-block h-[7px] w-[7px] rounded-full border"
-                    style={{ borderColor: "#94a3b8", backgroundColor: "#cbd5e1" }}
-                  />
-                  <span className="text-[0.52rem] font-bold text-ink-soft">0</span>
-                </span>
               </div>
             </div>
           </div>

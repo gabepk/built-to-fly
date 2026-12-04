@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Link } from "react-router-dom";
 import { GroupGlyph } from "./GroupGlyph";
 import { formatNumber } from "../lib/gbif";
 import type { FlyingGroup } from "../data/flyingGroups";
@@ -132,10 +131,10 @@ export function BubbleField({ items, activeId, onActivate, countryName }: Bubble
         const countSize = large ? radius * 0.46 : medium ? radius * 0.5 : radius * 0.55;
 
         return (
-          <Link
+          <button
             key={group.id}
-            to={`/species/${group.id}`}
-            className="bubble-drift group absolute z-10 block rounded-full focus-visible:z-30"
+            type="button"
+            className="bubble-drift absolute z-10 block cursor-pointer rounded-full focus-visible:z-30"
             style={{
               left: x - radius,
               top: y - radius,
@@ -144,15 +143,16 @@ export function BubbleField({ items, activeId, onActivate, countryName }: Bubble
               animationDelay: `${-index * 1.4}s`,
               animationDuration: `${8 + (index % 4)}s`,
             }}
-            aria-label={`${group.name}: ${countLabel} species recorded in ${countryName}. Open field notes.`}
-            onMouseEnter={() => onActivate(group.id)}
-            onFocus={() => onActivate(group.id)}
+            aria-label={`${group.name}: ${countLabel} species recorded in ${countryName}`}
+            aria-pressed={isActive}
+            onClick={() => onActivate(group.id)}
           >
             <span
-              className="relative flex h-full w-full flex-col items-center justify-center overflow-hidden rounded-full border-2 text-center transition-transform duration-300 group-hover:scale-[1.03]"
+              className="relative flex h-full w-full flex-col items-center justify-center overflow-hidden rounded-full border-2 text-center"
               style={{
                 backgroundColor: isActive ? group.softColor : "#ffffff",
                 borderColor: group.color,
+                borderStyle: group.flightType === "Glide" ? "dashed" : "solid",
                 color: "#0a2233",
                 boxShadow: isActive ? `0 0 0 3px ${group.color}33` : undefined,
               }}
@@ -170,17 +170,34 @@ export function BubbleField({ items, activeId, onActivate, countryName }: Bubble
                 {countLabel}
               </span>
               {large && (
-                <span className="relative mt-1.5 max-w-[82%] text-[0.72rem] font-extrabold leading-tight text-ink-soft">
-                  {group.shortName}
-                </span>
+                <>
+                  <span className="relative mt-1.5 max-w-[82%] text-[0.72rem] font-extrabold leading-tight text-ink-soft">
+                    {group.shortName}
+                  </span>
+                  <span
+                    className="relative mt-1 rounded-full px-2 py-0.5 text-[0.5rem] font-bold uppercase tracking-[0.12em]"
+                    style={{
+                      backgroundColor: group.flightType === "Glide" ? "#f1f5f9" : group.softColor,
+                      color: group.flightType === "Glide" ? "#475569" : group.color,
+                    }}
+                  >
+                  </span>
+                </>
               )}
               {!large && medium && (
-                <span className="relative mt-1 max-w-[85%] text-[0.58rem] font-extrabold leading-[1.05] text-ink-soft">
-                  {group.shortName}
-                </span>
+                <>
+                  <span className="relative mt-1 max-w-[85%] text-[0.58rem] font-extrabold leading-[1.05] text-ink-soft">
+                    {group.shortName}
+                  </span>
+                  <span
+                    className="relative mt-0.5 text-[0.48rem] font-bold uppercase tracking-[0.1em]"
+                    style={{ color: group.flightType === "Glide" ? "#64748b" : group.color }}
+                  >
+                  </span>
+                </>
               )}
             </span>
-          </Link>
+          </button>
         );
       })}
     </div>

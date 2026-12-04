@@ -23,53 +23,6 @@ type PathCard = {
   soft: string;
 };
 
-const PATH_CARDS: PathCard[] = [
-  {
-    index: "01",
-    title: "Species index",
-    description:
-      "Bubbles sized by the species recorded in your country. Hover to meet a group, click to dive into its world.",
-    to: "/species",
-    label: "Open the index",
-    icon: <Compass className="h-6 w-6" />,
-    accent: "#1372b8",
-    soft: "#eaf6ff",
-  },
-  {
-    index: "02",
-    title: "Wing atlas",
-    description:
-      "Feather, membrane, scale and silk: how evolution solved the same problem over and over, in wildly different materials.",
-    to: "/wings",
-    label: "Study the wings",
-    icon: <Feather className="h-6 w-6" />,
-    accent: "#7c3aed",
-    soft: "#ede9fe",
-  },
-  {
-    index: "03",
-    title: "Map room",
-    description:
-      "Every georeferenced record, plotted. Switch groups on and off to see who shares the air above your country.",
-    to: "/map",
-    label: "Open the map",
-    icon: <Map className="h-6 w-6" />,
-    accent: "#0d9488",
-    soft: "#ccfbf1",
-  },
-  {
-    index: "04",
-    title: "Field quiz",
-    description:
-      "Five questions, two photographs each. Match the adaptation to its owner and see how well you know the sky.",
-    to: "/quiz",
-    label: "Take the quiz",
-    icon: <HelpCircle className="h-6 w-6" />,
-    accent: "#b45309",
-    soft: "#fef3c7",
-  },
-];
-
 
 function HeroSky() {
   return (
@@ -174,16 +127,6 @@ export function HomePage() {
                 </Link>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="relative py-16 sm:py-20" aria-labelledby="paths-heading">
-        <div className="container-page">
-          <div className="mx-auto mt-10 grid max-w-4xl gap-5 sm:grid-cols-2">
-            {PATH_CARDS.map((card) => (
-              <PathCard key={card.to} card={card} />
-            ))}
           </div>
         </div>
       </section>
