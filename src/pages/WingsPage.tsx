@@ -30,28 +30,28 @@ type CloudConfig = {
 
 const HERO_CLOUDS: CloudConfig[] = [
   {
-    className: "left-[-10%] top-[40%] w-[clamp(260px,38vw,520px)]",
-    speed: 0.45,
+    className: "left-[-20%] top-[10%] w-[clamp(360px,48vw,920px)]",
+    speed: 0.65,
     opacity: 0.95,
     layer: "back",
   },
   {
-    className: "right-[-8%] top-[52%] w-[clamp(240px,34vw,480px)]",
-    speed: 0.3,
-    opacity: 0.9,
-    layer: "back",
-  },
-  {
-    className: "left-[14%] top-[70%] w-[clamp(200px,28vw,380px)]",
-    speed: 0.65,
+    className: "right-[-12%] top-[0%] w-[clamp(320px,84vw,860px)]",
+    speed: 0.4,
     opacity: 0.72,
     layer: "front",
   },
   {
-    className: "right-[6%] top-[60%] w-[clamp(170px,24vw,320px)]",
+    className: "left-[10%] top-[58%] w-[clamp(280px,36vw,520px)]",
     speed: 0.55,
-    opacity: 0.62,
+    opacity: 0.82,
     layer: "front",
+  },
+  {
+    className: "right-[10%] top-[48%] w-[clamp(240px,72vw,760px)]",
+    speed: 0.95,
+    opacity: 1,
+    layer: "back",
   },
 ];
 
@@ -257,7 +257,7 @@ export function WingsPage() {
     <div>
       <section className="relative overflow-x-clip overflow-y-visible bg-gradient-to-b from-brand-100/70 via-brand-50/40 to-cloud">
         <HeroClouds scrollY={scrollY} layer="back" />
-        <div className="container-page relative z-10 grid gap-10 py-16 pb-24 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:py-20 lg:pb-32">
+        <div className="container-page relative z-10 grid gap-10 py-30 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:py-50">
           <div className="animate-rise">
             <h1 className="mt-5 font-display text-[clamp(3.2rem,6.6vw,5.8rem)] leading-[0.9] tracking-[-0.02em] text-ink">
               Wings and more
@@ -270,7 +270,7 @@ export function WingsPage() {
         <HeroClouds scrollY={scrollY} layer="front" />
       </section>
 
-      <section className="container-page py-14 sm:py-16" aria-labelledby="specimens-heading">
+      <section className="container-page pt-32 pb-20 sm:pt-40 sm:pb-24" aria-labelledby="specimens-heading">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <h2 id="specimens-heading" className="font-display text-3xl text-ink sm:text-4xl">

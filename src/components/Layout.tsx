@@ -7,7 +7,7 @@ import { ScrollToTop } from "./ScrollToTop";
 
 const NAV_ITEMS = [
   { to: "/map", label: "Species Map" },
-  { to: "/wings", label: "Wing Types" },
+  { to: "/wings", label: "Wings" },
   { to: "/quiz", label: "Quiz !" },
 ];
 
