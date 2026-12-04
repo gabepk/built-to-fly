@@ -68,7 +68,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Powered flapping, often with a clap-and-fling motion.",
     wings:
       "Two pairs of membranous wings densely covered in scales. The forewings and hindwings move together, driven by muscles in the thorax. The scales give them colour, insulation and aerodynamic texture. Large-winged species can also glide, and some migrate thousands of kilometres.",
-    wingAnatomyNotes: "Overlapping scales, forewing and hindwing coupling, coiled proboscis",
+    wingAnatomyNotes: "Membranous wings densely covered in scales.",
     taxonomy: "Arthropoda › Insecta › Lepidoptera",
     examples: ["Peacock butterfly", "Silver-washed fritillary", "Hummingbird hawkmoth", "Common blue"],
     gbif: { taxonKey: 797 },
@@ -92,7 +92,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Powered flapping of the hindwings, with the elytra held open as stabilisers",
     wings:
       "A hard forewing, called elytra, is a cover for the membranous hindwing. The hindwings snap open for flight and fold with a complex spring mechanism.",
-    wingAnatomyNotes: "Protective elytra, folded hindwings, folding hinge and veins",
+    wingAnatomyNotes: "Has protective elytra",
     taxonomy: "Arthropoda › Insecta › Coleoptera",
     examples: ["Seven-spot ladybird", "Stag beetle", "May bug", "Violet ground beetle"],
     gbif: { taxonKey: 1470 },
@@ -116,7 +116,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Powered flapping of the forewings. The halteres vibrate in antiphase and feedback on body rotation, enabling fast turns and balance.",
     wings:
       "One pair of membranous forewings. The hindwings have evolved into halteres, organs that sense rotation, giving flies precise control of their flight",
-    wingAnatomyNotes: "Membranous forewing, haltere, indirect flight muscles",
+    wingAnatomyNotes: "Has a membranous forewing and hindwing became halteres",
     taxonomy: "Arthropoda › Insecta › Diptera",
     examples: ["Hoverfly", "House fly", "Mosquito", "Crane fly"],
     gbif: { taxonKey: 811 },
@@ -140,7 +140,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Silk threads are spun into the air and electrostatic forces help lift the spider clear of the ground. Some species can steer their direction, but most stay at the mercy of the wind.",
     wings:
       "No wings",
-    wingAnatomyNotes: "Gossamer silk threads, spinnerets, electrostatic charge",
+    wingAnatomyNotes: "Can take off in the air by using electrostatic charge",
     taxonomy: "Arthropoda › Arachnida › Araneae",
     examples: ["Linyphiidae sheet-weavers", "Crab spiders", "Garden orb-weavers"],
     gbif: { taxonKey: 1496 },
@@ -164,7 +164,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Direct, powered flapping. Each of the four wings has its own muscles, allowing independent control of stroke amplitude and angle.",
     wings:
       "Two pairs of long, veined membranous wings held outstretched at rest. The wings cannot fold back over the body.",
-    wingAnatomyNotes: "Independent wing muscles, dense venation, non-folding wings",
+    wingAnatomyNotes: "Most primitive of the winged animals",
     taxonomy: "Arthropoda › Insecta › Palaeoptera",
     examples: ["Emperor dragonfly", "Blue damselfly", "Four-spotted chaser", "Banded demoiselle"],
     gbif: { taxonKey: 789 },
@@ -188,7 +188,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Powered flapping. The membrane is muscular and the fingers can bend, giving bats exceptional manoeuvrability — better than most birds in tight spaces.",
     wings:
       "A hand-wing: elongated fingers joined by a membrane, with a propatagium at the shoulder and a tail membrane supported by a calcar bone.",
-    wingAnatomyNotes: "Elongated fingers, muscular membrane, calcar, free thumb",
+    wingAnatomyNotes: "Elongated fingers with membrane in between",
     taxonomy: "Chordata › Mammalia › Chiroptera",
     examples: ["Common pipistrelle", "Brown long-eared bat", "Daubenton's bat", "Greater horseshoe bat"],
     gbif: { taxonKey: 734 },
@@ -212,7 +212,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Powered flapping.",
     wings:
       "A skin membrane stretched between the body and the fourth finger - which became as thick as the arm bones.",
-    wingAnatomyNotes: "Elongated fourth finger, actinofibrils, pteroid bone, propatagium",
+    wingAnatomyNotes: "Elongated fourth finger and pteroid bone",
     taxonomy: "Chordata › Reptilia › Pterosauria",
     examples: ["Eudimorphodon", "Pterodactylus", "Quetzalcoatlus"],
     gbif: { q: "Pterosauria" },
@@ -236,7 +236,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "A powerful leap from the water, followed by passive gliding. He does not count it as flight because the tail touches the water and there's no self propulsion",
     wings:
       "Enlarged pectoral fins form the main wings. In some species, enlarged pelvic fins form a smaller rear pair of wings.",
-    wingAnatomyNotes: "Enlarged pectoral fins, pelvic fins, asymmetric tail lobe",
+    wingAnatomyNotes: "Has enlarged pectoral fins",
     taxonomy: "Chordata › Actinopterygii › Beloniformes › Exocoetidae",
     examples: ["Exocoetus", "Cypselurus", "Cheilopogon"],
     gbif: { taxonKey: 2968 },
@@ -260,7 +260,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Jumping and gliding from tree to tree.",
     wings:
       "A furred skin membrane (patagium) stretched between the forelimbs and hindlimbs, supported at the wrist by a styliform bone.",
-    wingAnatomyNotes: "Patagium, styliform wrist bone, rudder tail",
+    wingAnatomyNotes: "Rodent with furred skin membrane (patagium) stretched between the forelimbs and hindlimbs",
     taxonomy: "Chordata › Mammalia › Rodentia › Sciuridae › Pteromyini",
     examples: ["Siberian flying squirrel", "Southern flying squirrel", "Japanese giant flying squirrel"],
     gbif: { q: "Pteromyini" },
@@ -282,7 +282,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "This is one out of others independent origins of hand-to-foot gliding membranes among mammals, all in tree-dwelling lineages.",
     propulsion: "Jumping and gliding from tree to tree.",
     wings: "A furred skin membrane (patagium) stretched between the forelimbs and hindlimbs, supported at the wrist by a styliform bone.",
-    wingAnatomyNotes: "Patagium, fifth-finger attachment, rudder tail",
+    wingAnatomyNotes: "Marsupial with furred skin membrane (patagium) stretched between the forelimbs and hindlimbs",
     taxonomy: "Chordata › Mammalia › Diprotodontia › Petauridae › Petaurus",
     examples: ["Sugar glider", "Squirrel glider", "Mahogany glider"],
     gbif: { taxonKey: 8302764 },
@@ -306,7 +306,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Jumping and gliding from tree to tree.",
     wings:
       "Side wings from elongated dorsal ribs with membrane in between the bones. The wings fold when the lizard is climbing.",
-    wingAnatomyNotes: "Elongated dorsal ribs, patagial membrane, steering tail",
+    wingAnatomyNotes: "Elongated dorsal ribs",
     taxonomy: "Chordata › Reptilia › Squamata › Agamidae › Draco",
     examples: ["Draco volans", "Draco sumatranus", "Draco blanfordii"],
     gbif: { taxonKey: 2466605 },
@@ -329,7 +329,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
     propulsion: "Jumping and gliding",
     wings:
       "Webbed hands and feet with adhesive toe discs act as parachutes and steering surfaces.",
-    wingAnatomyNotes: "Webbed hands and feet, adhesive toe discs",
+    wingAnatomyNotes: "Webbed hands and feet",
     taxonomy: "Chordata › Amphibia › Anura › Phyllomedusidae",
     examples: ["Agalychnis spurrelli"],
     gbif: { taxonKey: 2428192 },
@@ -353,7 +353,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Powered flapping flight. The forewings and hindwings are coupled by tiny hooks (hamuli), so the two pairs beat as a single aerodynamic surface.",
     wings:
       "Two pairs of membranous wings, the forewings larger than the hindwings. A row of hamuli on the hindwing hooks into the forewing during flight.",
-    wingAnatomyNotes: "Hamuli wing coupling, membranous wings, narrow wing base",
+    wingAnatomyNotes: "A row of hamuli on the hindwing hooks",
     taxonomy: "Arthropoda › Insecta › Hymenoptera",
     examples: ["Western honey bee", "Buff-tailed bumblebee", "Common wasp", "Turnip sawfly"],
     gbif: { taxonKey: 1457 },
@@ -377,7 +377,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Powered flapping of the hindwings. In many true bugs the forewings act partly as covers, while in cicadas and hoppers both pairs are membranous and beat together.",
     wings:
       "Two pairs of wings. In true bugs (Heteroptera) the forewings are hemelytra: hardened at the base and membranous at the tip, folded flat over the back. Cicadas and hoppers often hold membranous wings roof-like over the body.",
-    wingAnatomyNotes: "Hemelytra or membranous wings, rostrum, flat or roof-like fold",
+    wingAnatomyNotes: "Hemelytra or membranous wings",
     taxonomy: "Arthropoda › Insecta › Hemiptera",
     examples: ["Green shield bug", "Cicada", "Rose aphid", "Common froghopper"],
     gbif: { taxonKey: 809 },
@@ -401,7 +401,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Jet propulsion from the siphon at take-off, followed by gliding. The fins and arms provide lift. They meet all three criteria (lift, direction, active thrust), making them a possible second invertebrate flier",
     wings:
       "Lateral fins form the main gliding surfaces; the spread arms add lift and stability.",
-    wingAnatomyNotes: "Lateral fins, spread arms, siphon jet",
+    wingAnatomyNotes: "Lateral fins and jet propulsion",
     taxonomy: "Mollusca › Cephalopoda › Oegopsida › Ommastrephidae",
     examples: ["Ommastrephes bartramii", "Todarodes pacificus"],
     gbif: { taxonKey: 6820 },
@@ -425,7 +425,7 @@ export const FLYING_GROUPS: FlyingGroup[] = [
       "Probably weak, flapping flight. Its shoulder anatomy limited the stroke, and it may have glided between trees.",
     wings:
       "Feathered forelimbs with asymmetric flight feathers, plus a long feathered tail.",
-    wingAnatomyNotes: "Asymmetric flight feathers, clawed hands, long bony tail",
+    wingAnatomyNotes: "Extinct species with asymmetric flight feathers",
     taxonomy: "Chordata › Reptilia › Archaeopteryx",
     examples: ["Archaeopteryx lithographica"],
     gbif: { q: "Archaeopteryx" },

@@ -286,21 +286,6 @@ export function SpeciesDetailPage() {
               soft={group.softColor}
             >
               <p>{group.wings}</p>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {group.wingAnatomyNotes.split(",").map((note) => (
-                  <span
-                    key={note}
-                    className="rounded-full border px-3 py-1 text-[0.65rem] font-bold"
-                    style={{
-                      borderColor: `${group.color}33`,
-                      backgroundColor: group.softColor,
-                      color: group.color,
-                    }}
-                  >
-                    {note.trim()}
-                  </span>
-                ))}
-              </div>
             </InfoBlock>
             <InfoBlock
               number="04"
@@ -325,7 +310,7 @@ export function SpeciesDetailPage() {
               <h2 className="mt-2 font-display text-4xl leading-none text-ink sm:text-5xl">
                 Seen in {country.name}
               </h2>
-              <div className="mt-2 grid grid-cols-4">
+              <div className="mt-2 grid grid-cols-2">
                   <div>
                     <p className="font-display text-4xl leading-none text-ink">
                       {countLoading ? "—" : counts ? formatNumber(counts.species.length) : "0"}

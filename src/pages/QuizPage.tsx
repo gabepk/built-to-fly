@@ -102,7 +102,7 @@ function buildRounds(pool: PoolEntry[]): Round[] {
     return {
       clue:
         QUIZ_CLUES[target.group.id] ??
-        `${target.group.wingAnatomyNotes}. ${target.group.wings}`,
+        `${target.group.wingAnatomyNotes}`,
       options,
       answerIndex,
     };
