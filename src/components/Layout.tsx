@@ -6,9 +6,9 @@ import { CountryPicker } from "./CountryPicker";
 import { ScrollToTop } from "./ScrollToTop";
 
 const NAV_ITEMS = [
-  { to: "/wings", label: "Wings" },
-  { to: "/map", label: "Map" },
-  { to: "/quiz", label: "Quiz" },
+  { to: "/map", label: "Species Map" },
+  { to: "/wings", label: "Wing Types" },
+  { to: "/quiz", label: "Quiz !" },
 ];
 
 function Header() {

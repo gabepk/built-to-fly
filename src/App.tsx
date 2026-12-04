@@ -47,11 +47,8 @@ export function App() {
           path="*"
           element={
             <ComingSoonPage
-              eyebrow="Lost in the clouds"
               title="This page has flown away."
-              description="The address you followed does not exist. Head back to the field guide and choose another flight path."
-              icon={<Compass className="h-7 w-7" />}
-              next={["Species index", "Wing atlas", "Map room", "Field quiz"]}
+              description="Error 404. The address you followed does not exist."
             />
           }
         />

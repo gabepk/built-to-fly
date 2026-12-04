@@ -134,14 +134,6 @@ function CountryPopup({
             <strong className="font-display text-xl text-ink">{formatNumber(entry.species)}</strong>{" "}
             species recorded
           </p>
-          <a
-            href={gbifSearchUrl(code, group)}
-            target="_blank"
-            rel="noreferrer"
-            className="mt-3 inline-flex items-center gap-1 text-[0.62rem] font-bold text-brand-700 hover:text-brand-900"
-          >
-            Open on GBIF <ArrowUpRight className="h-3 w-3" />
-          </a>
         </>
       ) : entry?.status === "error" ? (
         <>
@@ -162,13 +154,6 @@ function CountryPopup({
           Counting species…
         </p>
       )}
-
-      <Link
-        to={`/species/${group.id}`}
-        className="mt-3 flex items-center justify-between border-t border-line pt-2.5 text-[0.6rem] font-bold text-ink-soft transition hover:text-ink"
-      >
-        Read the field notes <ArrowUpRight className="h-3 w-3" />
-      </Link>
     </div>
   );
 }

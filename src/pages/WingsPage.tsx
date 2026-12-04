@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowRight,
@@ -17,6 +17,78 @@ import { WING_CATEGORIES, WING_TYPES, type WingType } from "../data/wingTypes";
 
 function filterLabel(category: string) {
   return category === "All" ? "All wings" : category;
+}
+
+type CloudLayer = "back" | "front";
+
+type CloudConfig = {
+  className: string;
+  speed: number;
+  opacity: number;
+  layer: CloudLayer;
+};
+
+const HERO_CLOUDS: CloudConfig[] = [
+  {
+    className: "left-[-10%] top-[40%] w-[clamp(260px,38vw,520px)]",
+    speed: 0.45,
+    opacity: 0.95,
+    layer: "back",
+  },
+  {
+    className: "right-[-8%] top-[52%] w-[clamp(240px,34vw,480px)]",
+    speed: 0.3,
+    opacity: 0.9,
+    layer: "back",
+  },
+  {
+    className: "left-[14%] top-[70%] w-[clamp(200px,28vw,380px)]",
+    speed: 0.65,
+    opacity: 0.72,
+    layer: "front",
+  },
+  {
+    className: "right-[6%] top-[60%] w-[clamp(170px,24vw,320px)]",
+    speed: 0.55,
+    opacity: 0.62,
+    layer: "front",
+  },
+];
+
+function CloudShape({ className, style }: { className?: string; style?: CSSProperties }) {
+  return (
+    <svg viewBox="0 0 200 120" fill="none" aria-hidden="true" className={className} style={style}>
+      <ellipse cx="58" cy="74" rx="30" ry="22" fill="white" />
+      <ellipse cx="88" cy="60" rx="34" ry="28" fill="white" />
+      <ellipse cx="124" cy="64" rx="32" ry="26" fill="white" />
+      <ellipse cx="154" cy="76" rx="26" ry="20" fill="white" />
+      <rect x="28" y="72" width="152" height="30" rx="15" fill="white" />
+    </svg>
+  );
+}
+
+function HeroClouds({ scrollY, layer }: { scrollY: number; layer: CloudLayer }) {
+  return (
+    <div
+      className={`pointer-events-none absolute inset-0 ${
+        layer === "front" ? "z-20" : "z-0"
+      }`}
+      aria-hidden="true"
+    >
+      {HERO_CLOUDS.filter((cloud) => cloud.layer === layer).map((cloud, index) => (
+        <CloudShape
+          key={`${layer}-${index}`}
+          className={`absolute ${cloud.className}`}
+          style={{
+            opacity: cloud.opacity,
+            transform: `translate3d(0, ${-scrollY * cloud.speed}px, 0)`,
+            filter: "drop-shadow(0 18px 36px rgba(120, 175, 215, 0.35))",
+            willChange: "transform",
+          }}
+        />
+      ))}
+    </div>
+  );
 }
 
 function HeroCase() {
@@ -150,36 +222,60 @@ export function WingsPage() {
   const flightGroups = FLYING_GROUPS.filter((group) => group.flightType === "Flight");
   const glidingGroups = FLYING_GROUPS.filter((group) => group.flightType === "Glide");
 
+  const [scrollY, setScrollY] = useState(0);
+
+  useEffect(() => {
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let frame = 0;
+
+    const onScroll = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => setScrollY(window.scrollY));
+    };
+
+    const update = () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      if (media.matches) {
+        setScrollY(0);
+        return;
+      }
+      onScroll();
+      window.addEventListener("scroll", onScroll, { passive: true });
+    };
+
+    update();
+    media.addEventListener("change", update);
+    return () => {
+      cancelAnimationFrame(frame);
+      media.removeEventListener("change", update);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, []);
+
   return (
     <div>
-      <section className="relative border-b border-line">
-        <div className="container-page relative grid gap-10 py-12 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:py-16">
+      <section className="relative overflow-x-clip overflow-y-visible bg-gradient-to-b from-brand-100/70 via-brand-50/40 to-cloud">
+        <HeroClouds scrollY={scrollY} layer="back" />
+        <div className="container-page relative z-10 grid gap-10 py-16 pb-24 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:py-20 lg:pb-32">
           <div className="animate-rise">
-            <p className="eyebrow">Wing atlas</p>
             <h1 className="mt-5 font-display text-[clamp(3.2rem,6.6vw,5.8rem)] leading-[0.9] tracking-[-0.02em] text-ink">
-              One problem.
-              <br />
-              Many <span className="italic text-brand-700">materials.</span>
+              Wings and more
             </h1>
             <p className="mt-6 max-w-lg text-base leading-relaxed text-ink-soft sm:text-lg">
-              Feathers, skin, scales, chitin, fin rays and silk. Evolution has built an airfoil out
-              of almost everything — and solved the same problem in wildly different ways.
+              Learn about the different types of mechanism that animals developed during their evolution.
             </p>
           </div>
-
-          <HeroCase />
         </div>
+        <HeroClouds scrollY={scrollY} layer="front" />
       </section>
 
       <section className="container-page py-14 sm:py-16" aria-labelledby="specimens-heading">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <h2 id="specimens-heading" className="font-display text-3xl text-ink sm:text-4xl">
-              Browse by material
+              Browse by structure
             </h2>
-            <p className="mt-1 text-sm text-ink-soft">
-              {WING_TYPES.length} wing types across {WING_CATEGORIES.length - 1} materials.
-            </p>
           </div>
         </div>
 

@@ -38,15 +38,6 @@ function SpeciesPanel({
       />
       <div className="relative">
         <div className="flex flex-wrap items-center gap-2">
-          <span
-            className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-[0.14em]"
-            style={{ backgroundColor: group.softColor, color: group.color }}
-          >
-            {group.category}
-          </span>
-          <span className="inline-flex items-center gap-1 rounded-full border border-line bg-white px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-[0.14em] text-ink-soft">
-            <Wind className="h-3 w-3" /> {group.flightType}
-          </span>
           {group.status === "Extinct" && (
             <span className="rounded-full bg-ink px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-[0.14em] text-white">
               Extinct
